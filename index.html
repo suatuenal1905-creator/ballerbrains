@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baller Brains – Fußballblog</title>
+<link rel="icon" type="image/png" href="assets/logo-badge.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&display=swap">
+<link rel="stylesheet" href="_ds/modernist-c90eca9b-20aa-45bf-9e17-13a66c2cd3f1/styles.css">
+
+<style>
+:root{
+  --color-bg:#0e0e0e; --color-surface:#181818; --color-text:#f6f4f5;
+  --color-accent:#ff66c4; --color-accent-400:#ff94d6; --color-accent-600:#e6379f; --color-accent-700:#b8237c;
+  --color-divider:rgba(246,244,245,.3);
+}
+body{margin:0;background:#0e0e0e;color:#f6f4f5;font-family:"Archivo",system-ui,sans-serif;}
+a{color:#ff66c4;text-decoration:none;}
+a:hover{color:#ff94d6;}
+:focus-visible{outline:2px solid #ff66c4;outline-offset:3px;}
+::selection{background:rgba(255,102,196,.35);}
+[style*="rgb(255, 102, 196)" i],[style*="rgb(255, 0, 128)" i],[style*="rgb(255, 37, 146)" i],[style*="rgb(255, 148, 214)" i],[style*="ff66c4" i],[style*="ff0080" i],[style*="ff2592" i],[style*="ff94d6" i]{transition:text-shadow .18s ease;}
+[style*="rgb(255, 102, 196)" i]:hover,[style*="rgb(255, 0, 128)" i]:hover,[style*="rgb(255, 37, 146)" i]:hover,[style*="rgb(255, 148, 214)" i]:hover,[style*="ff66c4" i]:hover,[style*="ff0080" i]:hover,[style*="ff2592" i]:hover,[style*="ff94d6" i]:hover,
+a:hover [style*="rgb(255, 102, 196)" i],a:hover [style*="rgb(255, 0, 128)" i],a:hover [style*="rgb(255, 37, 146)" i],a:hover [style*="rgb(255, 148, 214)" i],a:hover [style*="ff66c4" i],a:hover [style*="ff0080" i],a:hover [style*="ff2592" i],a:hover [style*="ff94d6" i],
+a:hover{text-shadow:0 0 10px rgba(255,102,196,.9),0 0 26px rgba(255,102,196,.5);}
+@keyframes bbGlow{0%,100%{opacity:.22;transform:scale(.95)}50%{opacity:1;transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){
+  [data-bb-glow]{animation-duration:3.4s!important}
+}
+</style>
+<style>
+.h0:hover{background:#e6379f !important}
+</style>
+</head>
+<body>
+<div style="height:100vh;overflow:hidden;background:#0e0e0e;color:#f6f4f5;display:flex;flex-direction:column;font-family:'Archivo',system-ui,sans-serif;">
+
+  <main style="flex:1;position:relative;overflow:hidden;">
+
+    <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max(100%,calc((100vh - 96px) * 1.7794));aspect-ratio:3000/1686;">
+      <img src="assets/hero.jpg" alt="Baller Brains" style="width:100%;height:100%;object-fit:cover;display:block;">
+      <div data-bb-glow="" style="position:absolute;left:50.2%;top:48%;width:32.67%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;">
+        <div data-bb-glow="" style="position:absolute;inset:-26%;border-radius:50%;background:radial-gradient(circle at 50% 50%, rgba(255,102,196,.85) 38%, rgba(255,102,196,.4) 50%, rgba(255,102,196,0) 70%);mask-image:conic-gradient(from 0deg, #000 0deg 128deg, transparent 172deg 262deg, #000 298deg 360deg);-webkit-mask-image:conic-gradient(from 0deg, #000 0deg 128deg, transparent 172deg 262deg, #000 298deg 360deg);animation:bbGlow 2.6s ease-in-out infinite;"></div>
+        <div style="position:absolute;inset:0;border-radius:50%;overflow:hidden;">
+          <img data-bb-beat="" src="assets/hero.jpg" alt="" style="width:306.12%;max-width:none;margin-left:-103.67%;margin-top:-32.55%;">
+        </div>
+      </div>
+    </div>
+
+    <header style="position:absolute;top:0;left:0;right:0;z-index:2;display:flex;align-items:baseline;justify-content:center;padding:20px 32px;border-bottom:2px solid #ff66c4;">
+      <span style="font-weight:900;font-size:15px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:#ff66c4;">Baller Brains</span>
+    </header>
+
+    <span style="position:absolute;right:32px;bottom:20px;z-index:2;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#ff66c4;white-space:nowrap;">Fußballblog &middot; Est. 2024</span>
+
+  </main>
+
+  <footer style="height:96px;display:flex;align-items:stretch;">
+    <a class="h0" href="blog.html" style="display:flex;align-items:center;justify-content:space-between;gap:32px;background:#ff66c4;color:#0e0e0e;padding:0 32px;flex:1 1 auto;text-decoration:none;font-weight:900;font-size:clamp(24px,3.4vw,46px);letter-spacing:-.02em;text-transform:uppercase;white-space:nowrap;transition:background .15s;">
+      <span>Erkunde Ballerbrains</span>
+      <span style="font-size:1.5em;line-height:.7;font-weight:400;">&rarr;</span>
+    </a>
+  </footer>
+
+</div>
+</body>
+</html>
